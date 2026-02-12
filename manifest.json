@@ -1,0 +1,29 @@
+{
+  "name": "Dropdown search",
+  "version": "1",
+  "manifest_version": 3,
+  "description": "Adds search inputs to dropdown (select) elements.",
+  "icons": {
+    "16": "icons/search-dropdown.png",
+    "32": "icons/search-dropdown.png",
+    "48": "icons/search-dropdown.png",
+    "128": "icons/search-dropdown.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["styles.css"],
+      "js": ["lib/jquery.min.js", "lib/tagSearcher.js", "lib/stringWords.js", "content-scripts/content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["images/*.jpeg"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "permissions": ["storage"]
+}
