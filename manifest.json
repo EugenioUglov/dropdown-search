@@ -2,7 +2,7 @@
   "name": "Dropdown Search",
   "version": "1.0.0",
   "manifest_version": 3,
-  "description": "Adds search inputs to dropdown (select) elements.",
+  "description": "Adds search inputs to dropdown (select) elements. Additionaly automatically adjusts the height and text wrapping behavior of all <select> elements to properly display long option text without truncation. It improves usability by preventing dropdown text from being cut off or displayed on a single clipped line.",
   "icons": {
     "16": "icons/search-dropdown.png",
     "32": "icons/search-dropdown.png",
