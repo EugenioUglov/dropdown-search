@@ -1,6 +1,6 @@
 {
-  "name": "Dropdown search",
-  "version": "1",
+  "name": "Dropdown Search",
+  "version": "1.0.0",
   "manifest_version": 3,
   "description": "Adds search inputs to dropdown (select) elements.",
   "icons": {
@@ -16,7 +16,7 @@
     {
       "matches": ["<all_urls>"],
       "css": ["styles.css"],
-      "js": ["lib/jquery.min.js", "lib/tagSearcher.js", "lib/stringWords.js", "content-scripts/content.js"]
+      "js": ["lib/jquery.min.js", "lib/tagSearcher.js", "lib/stringWords.js", "content-scripts/content.js", "content-scripts/selectElementHeightUpdater.js"]
     }
   ],
   "web_accessible_resources": [
