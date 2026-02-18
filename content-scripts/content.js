@@ -41,7 +41,24 @@
       font-weight: normal;
     }
   `;
-  document.head.appendChild(style);
+  
+  function injectStyles() {
+    const style = document.createElement('style');
+    style.textContent = `
+      .search-select-wrapper {
+        font-size: 14px;
+        font-family: inherit;
+      }
+    `;
+
+    document.head.appendChild(style);
+  }
+
+  if (document.head) {
+    injectStyles();
+  } else {
+    document.addEventListener("DOMContentLoaded", injectStyles);
+  }
 
 
   chrome.runtime.onMessage.addListener(function (request, sender, sendResponse) {
